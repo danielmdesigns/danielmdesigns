@@ -794,6 +794,7 @@
 /* ---------- utilities ---------- */
 @layer utilities {
   .mt-0 { margin-block-start: 0; }
+  .mt-24 { margin-block-start: 24px; }
   .mt-56 { margin-block-start: 56px; }
   .mt-64 { margin-block-start: 64px; }
   .mt-72 { margin-block-start: 72px; }

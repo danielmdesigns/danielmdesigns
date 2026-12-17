@@ -460,8 +460,6 @@
       transform: translateY(-4px);
       box-shadow: 0 32px 64px -32px rgb(0 0 0 / .45);
     }
-
-    &:hover .media img { transform: scale(1.06); }
   }
 
   .work-list {
@@ -546,6 +544,8 @@
     display: block;
 
     & .media { background: #2a2420; }
+
+    &.banner-symplist .media { background: #0a0d05; }
   }
 
   /* Link lists ("More work", "Around the web") */

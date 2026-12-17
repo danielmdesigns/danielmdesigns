@@ -1,203 +1,247 @@
 <!doctype html>
-<html>
-
+<html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <title>The Design Portfolio of Daniel Maldonado</title>
-  <meta name="description" content="Daniel Maldonado is a multidisciplinary designer anchored in the heart of Austin, Texas with a focus on interaction design & user experiences.">
-  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
-  <link rel="stylesheet" href="css/css.css">
-  <link href="https://fonts.googleapis.com/css?family=Lora:400,400i,700|Roboto&display=swap" rel="stylesheet">
-</head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Putting the Equals Button Where Your Thumb Is · Daniel Maldonado</title>
+<meta name="description" content="Count was a side project specific to rejuvenating dull and tired calculators. The challenge was to create something usable and beautiful. As a casual user…">
+<link rel="canonical" href="https://danielmdesigns.com/count.html">
 
-<body>
-  <main class="wide">
-    <header>
-      <a href="index.html">
-        <img class="logo" src="img/dwm.svg" alt="Daniel Maldonado">
-      </a>
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Daniel Maldonado">
+<meta property="og:title" content="Putting the Equals Button Where Your Thumb Is · Daniel Maldonado">
+<meta property="og:description" content="Count was a side project specific to rejuvenating dull and tired calculators. The challenge was to create something usable and beautiful. As a casual user…">
+<meta property="og:url" content="https://danielmdesigns.com/count.html">
+<meta property="og:image" content="https://danielmdesigns.com/assets/img/count-01.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#ffffff">
+
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Halant:wght@300;400;500&amp;family=Geist:wght@300..600&amp;display=swap">
+<script>try{if(localStorage.getItem('dm-theme')==='dark')document.documentElement.dataset.theme='dark'}catch{}</script>
+<link rel="stylesheet" href="assets/css/main.css">
+<script type="module" src="assets/js/main.js"></script>
+</head>
+<body id="top">
+<a class="skip-link" href="#main">Skip to content</a>
+<div class="progress" aria-hidden="true"></div>
+<header class="site-header">
+  <div class="site-bar in">
+    <nav aria-label="Primary">
+      <ul>
+        <li><a href="./" aria-current="true">Work</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="resume.pdf" target="_blank" rel="noopener">Resume</a></li>
+        <li><a href="mailto:daniel@danielmdesigns.com">Contact</a></li>
+      </ul>
+    </nav>
+    <button class="theme-toggle" type="button" aria-pressed="false">
+      <span class="visually-hidden">Dark mode</span>
+      <svg class="icon-sun" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"></path></svg>
+      <svg class="icon-moon" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5z"></path></svg>
+    </button>
+  </div>
+  <a class="monogram in delay-1" href="./" aria-label="Daniel Maldonado, home">
+    <svg aria-hidden="true" width="48" height="46"><use href="assets/img/icons.svg#dm"></use></svg>
+  </a>
+</header>
+
+<main id="main">
+  <article class="page">
+    <header class="page-head">
+      <h1 class="in delay-3">Putting the Equals Button Where Your Thumb Is</h1>
     </header>
-    <h1 class="text-center margin-bottom__4">Count Calculator</h1>
-    <figure>
-      <img src="img/count-collage.png" alt="">
+    <figure class="mt-64">
+      <picture class="media settle in delay-5">
+        <img src="assets/img/count-01.jpg" alt="The Count app on iPhone surrounded by sketches and paper prototypes" width="1453" height="1072" decoding="async" fetchpriority="high">
+      </picture>
       <figcaption>A glimpse behind the scenes to see how it all was done.</figcaption>
     </figure>
-
-    <h2>Overview</h2>
-    <p>Count was a side project specific to rejuvenating dull and tired calculators. The challenge was to create
-      something usable and beautiful. As a casual user myself, I found that the free and paid number crunchers in the
-      App Store were too complex, unintuitive or just plain boring. The solution created was largely influenced by my
-      own personal experiences.</p>
-
-    <blockquote>“Count is a fashionable calculator that allows you to do math quickly without the hassle of ever having
-      to think about it. Same outcome, just a better experience!”</blockquote>
-
-    <h2>Problem</h2>
-    <p>To start, I began researching the history of PDAs. A flood of questions came to mind when I thought about
-      calculators, their design, and overall use. I was curious to explore other creative ways to accommodate users like
-      myself who faced similar issues.</p>
-
-    <h2>List Heading</h2>
-    <ol>
-      <li>What's actually being used? Math alone can get overwhelming quick, so what are the essential mathematical
-        functions we need? Why are some keys twice the size of others? Why is the equal key so teensy? 00s? What do some
-        of these even do?</li>
-      <li>Button architecture. The location, arrangement and architecture of most calculators have worked for many
-        years. But think, could this be better? The equal button is the most often used action because it is vital in
-        evaluating the result of every operation.</li>
-      <li>They're ugly! At the end of the day, who really cares if a hideous tool gets the job done, as long as it’s
-        correct, right? This would merely be a cherry on top.</li>
-    </ol>
-
+    <section class="prose">
+      <h2 class="reveal">Overview</h2>
+      <p>Count was a side project specific to rejuvenating dull and tired calculators. The challenge was to create something usable and beautiful. As a casual user myself, I found that the free and paid number crunchers in the App Store were too complex, unintuitive or just plain boring. The solution created was largely influenced by my own personal experiences.</p>
+    </section>
+    <figure class="reveal pullquote mt-96">
+      <blockquote>“Count is a fashionable calculator that allows you to do math quickly without the hassle of ever having to think about it. Same outcome, just a better experience!”</blockquote>
+    </figure>
+    <section class="prose">
+      <h2 class="reveal">Problem</h2>
+      <p>To start, I began researching the history of PDAs. A flood of questions came to mind when I thought about calculators, their design, and overall use. I was curious to explore other creative ways to accommodate users like myself who faced similar issues.</p>
+    </section>
+    <section class="prose mt-56">
+      <h2 class="reveal">Questions</h2>
+      <ol>
+        <li>What's actually being used? Math alone can get overwhelming quick, so what are the essential mathematical functions we need? Why are some keys twice the size of others? Why is the equal key so teensy? 00s? What do some of these even do?</li>
+        <li>Button architecture. The location, arrangement and architecture of most calculators have worked for many years. But think, could this be better? The equal button is the most often used action because it is vital in evaluating the result of every operation.</li>
+        <li>They're ugly! At the end of the day, who really cares if a hideous tool gets the job done, as long as it’s correct, right? This would merely be a cherry on top.</li>
+      </ol>
+    </section>
     <figure>
-      <img src="img/count-infographic.jpg" alt="">
+      <picture class="media settle reveal">
+        <img src="assets/img/count-02.jpg" alt="Pie charts of calculator survey results" width="1400" height="1008" loading="lazy" decoding="async">
+      </picture>
       <figcaption>Results of interviewing and surveying 22 individuals on using calculators.</figcaption>
     </figure>
-
-    <h2>Discovery</h2>
-    <p>Surveys were filled out anonymously to get the ball rolling. I conducted in-person interviews shortly thereafter
-      to gain further insights. By listening, observing, and taking notes on how people performed basic arithmetic, this
-      is what I found:</p>
-
-    <ol>
-      <li>Designed for average people. Not everybody needs square root, memory storage, fractions, etc., etc. Outside of
-        10 keys and basic functions, 12 of 16 test subjects demonstrated that they wouldn’t use additional keys even if
-        they are available. For example, most people would delete the entire expression if they made a mistake in
-        contrast to using the ‘DEL’ or ‘C’ operation.</li>
-      <li>It's easy to use. There should be nothing to learn. No onboarding process, start up screens or walkthroughs
-        necessary. In most cases, users need the result as soon as the application is opened.</li>
-      <li>Very fast. While the problem is still memorized, people need to input these values to obtain the results
-        quickly. Meaning, the app should be quick to open, quick to input, and quick to receive an answer.</li>
-    </ol>
-
+    <section class="prose">
+      <h2 class="reveal">Discovery</h2>
+      <p>Surveys were filled out anonymously to get the ball rolling. I conducted in-person interviews shortly thereafter to gain further insights. By listening, observing, and taking notes on how people performed basic arithmetic, this is what I found:</p>
+      <ol>
+        <li>Designed for average people. Not everybody needs square root, memory storage, fractions, etc., etc. Outside of 10 keys and basic functions, 12 of 16 test subjects demonstrated that they wouldn’t use additional keys even if they are available. For example, most people would delete the entire expression if they made a mistake in contrast to using the ‘DEL’ or ‘C’ operation.</li>
+        <li>It's easy to use. There should be nothing to learn. No onboarding process, start up screens or walkthroughs necessary. In most cases, users need the result as soon as the application is opened.</li>
+        <li>Very fast. While the problem is still memorized, people need to input these values to obtain the results quickly. Meaning, the app should be quick to open, quick to input, and quick to receive an answer.</li>
+      </ol>
+    </section>
     <figure>
-      <img src="img/count-moodboard.jpg" alt="">
+      <picture class="media settle reveal">
+        <img src="assets/img/count-03.jpg" alt="Wall of printed calculator designs with sticky notes" width="2400" height="1800" loading="lazy" decoding="async">
+      </picture>
       <figcaption>Analyzing designs, architecture, functions and more.</figcaption>
     </figure>
-
-    <h2>User Stories</h2>
-    <p>It was important to truly empathize the juncture in time that a calculator is used. User stories based on all of
-      the aforementioned data collected was one of the best ways to accomplish the task. Quick, brief statements allowed
-      to quickly identify the user and their need(s) while safely iterating over ideas to resolve them.</p>
-
+    <section class="prose">
+      <h2 class="reveal">User Stories</h2>
+      <p>It was important to truly empathize the juncture in time that a calculator is used. User stories based on all of the aforementioned data collected was one of the best ways to accomplish the task. Quick, brief statements allowed me to quickly identify the user and their need(s) while safely iterating over ideas to resolve them.</p>
+    </section>
     <figure>
-      <img src="img/count-stories.png" alt="">
+      <picture class="media settle reveal">
+        <img src="assets/img/count-04.jpg" alt="Handwritten user story cards" width="1324" height="732" loading="lazy" decoding="async">
+      </picture>
       <figcaption>Recognize the variety of ways people use calculators.</figcaption>
     </figure>
-
-    <h2>Sketching</h2>
-    <p>Focused on improving speed and usability, the most unique aspect of the app was placement of the equality button.
-      Intriguing articles on <a href="https://goo.gl/rsKk0L" class="link" target="_blank">alistapart</a> and <a
-        href="https://goo.gl/QfpZh" class="link" target="_blank">uxmatters</a> regarding how owners hold their devices,
-      screen sizes increasing not only in actual size, but also popularity — I thought, why not experiment and explore
-      other alternatives?</p>
-
+    <section class="prose">
+      <h2 class="reveal">Sketching</h2>
+      <p>Focused on improving speed and usability, the most unique aspect of the app was placement of the equality button. Intriguing articles on <a class="link" href="https://alistapart.com/article/how-we-hold-our-gadgets/" rel="noopener" target="_blank">alistapart</a> and <a class="link" href="https://www.uxmatters.com/mt/archives/2013/02/how-do-users-really-hold-mobile-devices.php" rel="noopener" target="_blank">uxmatters</a> regarding how owners hold their devices, screen sizes increasing not only in actual size, but also popularity, I thought, why not experiment and explore other alternatives?</p>
+    </section>
     <figure>
-      <img src="img/count-thumbZone.png" alt="">
+      <picture class="media settle reveal">
+        <img src="assets/img/count-05.jpg" alt="Thumb zone maps for iPhone screen sizes" width="800" height="406" loading="lazy" decoding="async">
+      </picture>
       <figcaption>One of many reasons why I wanted to rethink calculators. Credit to scotthurff.com.</figcaption>
     </figure>
-
     <figure>
-      <img src="img/count-sketches.jpg" alt="">
+      <picture class="media settle reveal">
+        <img src="assets/img/count-06.jpg" alt="Calculator concept sketches" width="1400" height="1203" loading="lazy" decoding="async">
+      </picture>
       <figcaption>Sketching and brainstorming calculator concepts based on data.</figcaption>
     </figure>
-
-    <h2>Prototyping</h2>
-    <p>After brainstorming, lo-fidelity prototypes were developed. With the iOS calculator app being the baseline, small
-      modifications were made to the arrangement of operations, integer patterns, as well as adding and/or removing
-      seldom used formulas.</p>
-
+    <section class="prose">
+      <h2 class="reveal">Prototyping</h2>
+      <p>After brainstorming, lo-fidelity prototypes were developed. With the iOS calculator app being the baseline, small modifications were made to the arrangement of operations, integer patterns, as well as adding and/or removing seldom used formulas.</p>
+    </section>
     <figure>
-      <img src="img/count-prototype.jpg" alt="">
+      <picture class="media settle reveal">
+        <img src="assets/img/count-07.jpg" alt="Paper calculator prototypes with different button layouts" width="1800" height="2400" loading="lazy" decoding="async">
+      </picture>
       <figcaption>A collection of prototypes tested with real people.</figcaption>
     </figure>
-
-    <h2>Design</h2>
-    <p>Initial scope was to encompass an ‘all-in-one’ application that would provide basic calculator functionality
-      along with tip splitting and percentage computing. Unfortunately, I needed to scale back my intentions so that I
-      could focus on releasing an operative product.</p>
-
-    <figure>
-      <img class="img-sm" src="img/count-gif.gif" alt="">
+    <section class="prose">
+      <h2 class="reveal">Design</h2>
+      <p>Initial scope was to encompass an ‘all-in-one’ application that would provide basic calculator functionality along with tip splitting and percentage computing. Unfortunately, I needed to scale back my intentions so that I could focus on releasing an operative product.</p>
+    </section>
+    <figure class="narrow narrow-360">
+      <picture class="media settle reveal">
+        <img src="assets/img/count-08.gif" alt="Animated Count calculator doing simple math" width="360" height="612" loading="lazy" decoding="async">
+      </picture>
       <figcaption>High fidelity animated gif using COUNT for simple math.</figcaption>
     </figure>
-
-    <p>App architecture was based on direct feedback, user testing and iteration. Users already familiar with common
-      button layouts took longer to complete tasks on contrasting prototypes. That said, participants felt that ‘C’,
-      meaning clear, was more clear than ‘AC’. Additionally, the decimal ‘.’ was placed on the left hand side due to its
-      infrequent use. Finally, the equality operator scored admirably for its accessibility, which was a leading goal.
-    </p>
-
+    <section class="prose mt-56">
+      <p>App architecture was based on direct feedback, user testing and iteration. Users already familiar with common button layouts took longer to complete tasks on contrasting prototypes. That said, participants felt that ‘C’, meaning clear, was more clear than ‘AC’. Additionally, the decimal ‘.’ was placed on the left hand side due to its infrequent use. Finally, the equality operator scored admirably for its accessibility, which was a leading goal.</p>
+    </section>
     <figure>
-      <img src="img/count-mockup.png" alt="">
+      <picture class="media settle reveal">
+        <img src="assets/img/count-09.jpg" alt="Final Count screens on two iPhones" width="1200" height="900" loading="lazy" decoding="async">
+      </picture>
       <figcaption>Final design and solution implementation.</figcaption>
     </figure>
-
-    <p>Interface is constructed of a beautiful relaxing gradient, uses one consistent typeface, Roboto, with various
-      font weights to ensure readability and typographical hierarchy. It also contains subtle, yet smooth digit
-      transitions. The icon resembles a pie chart where 25% of the smile makes up the whole.</p>
-
+    <section class="prose mt-56">
+      <p>Interface is constructed of a beautiful relaxing gradient, uses one consistent typeface, Roboto, with various font weights to ensure readability and typographical hierarchy. It also contains subtle, yet smooth digit transitions. The icon resembles a pie chart where 25% of the smile makes up the whole.</p>
+    </section>
     <figure>
-      <img src="img/count-styleguide.jpg" alt="">
+      <picture class="media settle reveal">
+        <img src="assets/img/count-10.jpg" alt="Count style guide with logo, fonts, gradient, and colors" width="1400" height="1047" loading="lazy" decoding="async">
+      </picture>
       <figcaption>Short style guide composed of colors, gradients, and typography.</figcaption>
     </figure>
-
-    <h2>Development</h2>
-    <p>In order to spell out what the application would do for people using it, there needed to be a high level set of
-      requirements to work from. At the core, it was desired that:</p>
-
-    <ol>
-      <li>As a user, I can add, subtract, multiply and/or divide two numbers</li>
-      <li>As a user, I can erase the input with a clear button</li>
-      <li>As a user, I can continue chaining mathematical operations together until I tap the equal button, and the
-        calculator will display the correct result</li>
-    </ol>
-
-    <p>This was the first time I used flexbox on a project and I was thrilled at how well it worked and how flexible it
-      was. I sprinkled in a few micro interactions for feedback, and we had ourselves an app.</p>
-    <p>Other features included checking for display length and decreasing the font size if the equation exceeded view.
-      Somehow I managed to hack my way through JavaScript regular expressions to swap keyboard operators ‘*’ & ‘/’ for
-      multiplication and division symbols ‘×’ & ‘÷’.</p>
-
-    <figure>
-      <img src="img/count-regEx.png" alt="">
+    <section class="prose">
+      <h2 class="reveal">Development</h2>
+      <p>In order to spell out what the application would do for people using it, there needed to be a high level set of requirements to work from. At the core, it was desired that:</p>
+      <ol>
+        <li>As a user, I can add, subtract, multiply and/or divide two numbers</li>
+        <li>As a user, I can erase the input with a clear button</li>
+        <li>As a user, I can continue chaining mathematical operations together until I tap the equal button, and the calculator will display the correct result</li>
+      </ol>
+      <p>This was the first time I used flexbox on a project and I was thrilled at how well it worked and how flexible it was. I sprinkled in a few micro interactions for feedback, and we had ourselves an app.</p>
+      <p>Other features included checking for display length and decreasing the font size if the equation exceeded view. Somehow I managed to hack my way through JavaScript regular expressions to swap keyboard operators ‘*’ &amp; ‘/’ for multiplication and division symbols ‘×’ &amp; ‘÷’.</p>
+    </section>
+    <figure class="narrow narrow-469">
+      <picture class="media settle reveal">
+        <img src="assets/img/count-11.jpg" alt="Code snippet replacing × and ÷ with * and /" width="469" height="104" loading="lazy" decoding="async">
+      </picture>
       <figcaption>Using JavaScript regular expressions to alternate symbols/operators.</figcaption>
     </figure>
-
-    <p>Delays on user tap gestures forced me to hook a wondrous library, fastclick.js to solve a 300ms lag on touch UIs.
-      Super easy implementation against other polyfills and plugins previously used in the past. Keycodes for keypad
-      conversion were also quite complicated to make compatible across all browsers. Unfortunately, I was unable to
-      develop a Google Chrome extension due to the slow and unsafe eval() method.</p>
-
+    <section class="prose mt-56">
+      <p>Delays on user tap gestures forced me to hook a wondrous library, fastclick.js to solve a 300ms lag on touch UIs. Super easy implementation against other polyfills and plugins previously used in the past. Keycodes for keypad conversion were also quite complicated to make compatible across all browsers. Unfortunately, I was unable to develop a Google Chrome extension due to the slow and unsafe eval() method.</p>
+    </section>
     <figure>
-      <img src="img/count-keyCodes.png" alt="">
+      <picture class="media settle reveal">
+        <img src="assets/img/count-12.jpg" alt="Keypad keycode handling code" width="1134" height="821" loading="lazy" decoding="async">
+      </picture>
       <figcaption>Giving accessibility to phones, tablets, desktops, and keyboards.</figcaption>
     </figure>
+    <section class="prose">
+      <h2 class="reveal">Looking Forward</h2>
+      <p>After two months of developing and roughly a month of research, COUNT was deployed and marketed mostly via word of mouth. Adding tip and percentage components are still very honest goals that hopefully come sooner than later. Producing a desktop or browser version is also highly desired. While I believe this was a successful first stab, the final design undoubtedly is not the only way to solve this particular problem. In fact, it would be wonderful to continue testing and iterating concepts that would generate and validate alternate solutions.</p>
+      <p>Download <a class="link" href="https://danielmdesigns.github.io/countapp/" rel="noopener" target="_blank">COUNT</a>, view the source publicly on <a class="link" href="https://github.com/danielmdesigns/countapp" rel="noopener" target="_blank">GitHub</a>, or view a visual case study on <a class="link" href="https://www.behance.net/gallery/52989781/COUNT-Calculator-App" rel="noopener" target="_blank">Bēhance</a>.</p>
+    </section>
+    <section class="related">
+      <h2 class="section-title reveal">Other projects</h2>
+      <ul class="related-grid">
+        <li>
+          <a class="card reveal" href="one-platform.html">
+            <picture class="media">
+              <img src="assets/img/home-01.jpg" alt="One Platform home, Workspaces, and Design screens" width="2400" height="1313" loading="lazy" decoding="async">
+            </picture>
+            <h3>One Platform: Designing for Agentic AI</h3>
+            <p>A unified, AI-powered experience across the Boomi portfolio.</p>
+          </a>
+        </li>
+        <li>
+          <a class="card reveal" href="boomi.html">
+            <picture class="media">
+              <img src="assets/img/home-02.jpg" alt="The redesigned Boomi Integration build canvas" width="1960" height="1072" loading="lazy" decoding="async">
+            </picture>
+            <h3>Redesigning How Developers Build Integrations</h3>
+            <p>The first major UX overhaul in about 18 years.</p>
+          </a>
+        </li>
+      </ul>
+    </section>
+  </article>
+</main>
 
-    <h2>Looking Forward</h2>
-    <p>After two months of developing and roughly a month of research, COUNT was deployed and marketed mostly via word
-      of mouth. Adding tip and percentage components are still very honest goals that hopefully come sooner than later.
-      Producing a desktop or browser version is also highly desired. While I believe this was a successful first stab,
-      the final design undoubtedly is not the only way to solve this particular problem. In fact, it would be wonderful
-      to continue testing and iterating concepts that would generate and validate alternate solutions.</p>
-    <p>Download <a href="http://www.danielmdesigns.com/app/countapp/" class="link" target="_blank">COUNT</a>, view the
-      source publicly on <a href="https://github.com/danielmdesigns/countapp" class="link" target="_blank">GitHub</a>,
-      or view a visual case study on <a href="https://goo.gl/7f2E2t" class="link" target="_blank">Bēhance</a>.</p>
-
-    <div class="project-nav">
-      <a class="project-nav__prev" href="index.html">Home</a>
-      <a class="project-nav__next" href="rs-mobile.html">Next</a>
-    </div>
-  </main>
-
-  <!-- <div id="js-top" class="back-to-top slideLeft">
-	Back To Top &#8593;
-</div> -->
-
-  <!--Most Current jQuery-->
-  <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.1.0/jquery.min.js"></script>
-  <script src="js/scripts.js"></script>
-
+<footer class="site-footer">
+  <div class="contact reveal">
+    <p>Have something complicated?<br>Let’s make it obvious.</p>
+    <a class="link" href="mailto:daniel@danielmdesigns.com">daniel@danielmdesigns.com</a>
+  </div>
+  <div class="colophon">
+    <a class="monogram" href="./" aria-label="Daniel Maldonado, home">
+      <svg aria-hidden="true" width="34" height="33"><use href="assets/img/icons.svg#dm"></use></svg>
+    </a>
+    <hr>
+    <a href="#top">Back to top ↑</a>
+    <ul class="social">
+      <li><a href="mailto:daniel@danielmdesigns.com">Email</a></li>
+      <li><a href="https://dribbble.com/danielmdesigns" rel="noopener">Dribbble</a></li>
+      <li><a href="https://www.behance.net/danielmdesigns" rel="noopener">Béhance</a></li>
+      <li><a href="https://www.linkedin.com/in/danielwmaldonado/" rel="noopener">LinkedIn</a></li>
+    </ul>
+    <p class="fine-print">© 2026 Daniel Maldonado. Last updated on <time datetime="2026-12-16">December 16, 2026</time>.</p>
+  </div>
+</footer>
 </body>
-
 </html>

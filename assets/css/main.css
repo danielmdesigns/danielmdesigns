@@ -763,6 +763,32 @@
     outline-offset: 3px;
     border-radius: 2px;
   }
+
+  .toast {
+    position: fixed;
+    inset-block-end: 32px;
+    inset-inline-start: 50%;
+    z-index: 30;
+    margin: 0;
+    padding-block: 10px;
+    padding-inline: 18px;
+    border-radius: 999px;
+    background: var(--color-ink);
+    color: var(--color-bg);
+    font-family: var(--font-sans);
+    font-size: 14px;
+    line-height: 1.2;
+    white-space: nowrap;
+    pointer-events: none;
+    opacity: 0;
+    translate: -50% 8px;
+    transition: opacity .3s var(--ease), translate .3s var(--ease);
+
+    &.is-visible {
+      opacity: 1;
+      translate: -50% 0;
+    }
+  }
 }
 
 /* ---------- utilities ---------- */
